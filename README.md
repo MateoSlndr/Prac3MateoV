@@ -1,2 +1,2 @@
-# GameJam26
-Summer Game Jam 2026 with Jaiden
+# Prac3
+Prac 3 started from a game jam
